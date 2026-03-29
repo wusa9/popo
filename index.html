@@ -131,20 +131,6 @@
     50%{transform:translateX(-50%) translateY(8px);}
   }
 
-  /* ── STATS ── */
-  .stats {
-    background:linear-gradient(135deg,#FF6B35 0%,#FF4500 100%);
-    display:flex; justify-content:center; flex-wrap:wrap;
-  }
-  .stat-item {
-    flex:1 1 140px; text-align:center; padding:24px 16px;
-    border-right:1px solid rgba(255,255,255,.18);
-  }
-  .stat-item:last-child { border-right:none; }
-  .stat-num { font-family:'Nunito',sans-serif; font-size:2.2rem; font-weight:900; color:var(--yellow); line-height:1; }
-  .stat-label { font-size:.78rem; color:rgba(255,255,255,.9); margin-top:5px; letter-spacing:.5px; }
-  .stat-sub { font-size:.65rem; color:rgba(255,255,255,.6); margin-top:2px; }
-
   /* ── FEATURES ── */
   .features { padding:50px 24px 40px; max-width:760px; margin:0 auto; text-align:center; }
   .section-tag {
@@ -157,25 +143,25 @@
   .section-title { font-size:clamp(1.4rem,4.5vw,1.9rem); font-weight:900; margin-bottom:26px; }
 
   .feat-list {
-    border:1.5px solid #FFD7AA; border-radius:20px; overflow:hidden;
-    box-shadow:0 6px 28px rgba(255,107,53,.1); background:#fff;
+    background: transparent;
   }
   .feat-row {
-    display:flex; align-items:center; gap:16px;
-    padding:18px 22px; border-bottom:1.5px solid #FFF0E0;
-    transition:background .18s;
+    display:flex; align-items:center; gap:18px;
+    padding:20px 8px;
+    border-bottom:1px solid #F0E6DF;
+    transition:opacity .18s;
   }
   .feat-row:last-child { border-bottom:none; }
-  .feat-row:hover { background:#FFF8F4; }
+  .feat-row:hover { opacity:.82; }
   .feat-icon-wrap {
-    width:46px; height:46px;
+    width:48px; height:48px;
     background:linear-gradient(135deg,#FFF3E0,#FFE0B2);
-    border-radius:13px; display:flex; align-items:center; justify-content:center;
-    font-size:1.4rem; flex-shrink:0; border:1.5px solid #FFCC80;
+    border-radius:50%; display:flex; align-items:center; justify-content:center;
+    font-size:1.45rem; flex-shrink:0;
   }
   .feat-text { text-align:left; flex:1; }
-  .feat-title { font-weight:900; font-size:.92rem; color:var(--warm-dark); margin-bottom:3px; }
-  .feat-desc { font-size:.8rem; color:#8D6E63; line-height:1.5; }
+  .feat-title { font-weight:900; font-size:.95rem; color:var(--warm-dark); margin-bottom:3px; }
+  .feat-desc { font-size:.81rem; color:#A1887F; line-height:1.55; }
   .feat-tag {
     background:#FFF3E0; color:var(--coral); font-size:.7rem; font-weight:700;
     padding:4px 12px; border-radius:999px; white-space:nowrap; flex-shrink:0;
@@ -284,31 +270,11 @@
   </div>
 </section>
 
-<!-- STATS -->
-<div class="stats">
-  <div class="stat-item">
-    <div class="stat-num">1000+</div>
-    <div class="stat-label">精選商品</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num">50+</div>
-    <div class="stat-label">每日新增</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num">3折起</div>
-    <div class="stat-label">最低折扣</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num">免費</div>
-    <div class="stat-label">瀏覽所有商品</div>
-    <div class="stat-sub">不需付費，直接看</div>
-  </div>
-</div>
 
 <!-- FEATURES -->
 <section class="features">
   <span class="section-tag">為什麼選我們</span>
-  <h2 class="section-title">每一樣都值得搶 🛒</h2>
+  <h2 class="section-title">每一樣都值得搶 🏆</h2>
   <div class="feat-list">
     <div class="feat-row">
       <div class="feat-icon-wrap">💰</div>
